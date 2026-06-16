@@ -1,0 +1,24 @@
+﻿@model ToDoList.Models.User
+
+<h2>Register</h2>
+
+<form method="post" asp-action="Register">
+
+    <div>
+        <label>Name</label>
+        <input asp-for="Name" />
+    </div>
+
+    <div>
+        <label>Email</label>
+        <input asp-for="Email" />
+    </div>
+
+    <div>
+        <label>Password</label>
+        <input asp-for="password" />
+    </div>
+
+    <button type="submit">Register</button>
+
+</form>

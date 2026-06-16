@@ -1,0 +1,32 @@
+﻿@model List<ToDoList.Models.TaskItem>
+
+<h2>My Tasks</h2>
+
+
+<a href="/Tasks/Create">➕ Add Task</a>
+<a href="/Account/Logout">Logout</a>
+
+
+<table border="1">
+    <tr>
+        <th>Title</th>
+        <th>Status</th>
+        <th>Due Date</th>
+        <th>Actions</th>
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Status</td>
+            <td>@item.DueDate</td>
+            <td>
+                <a href="/Tasks/Edit/@item.TaskItemId">Edit</a> |
+                <a href="/Tasks/Details/@item.TaskItemId">Details</a> |
+                <a href="/Tasks/Delete/@item.TaskItemId">Delete</a> |
+                <a href="/Tasks/Complete/@item.TaskItemId">Complete</a>
+            </td>
+        </tr>
+    }
+</table>
